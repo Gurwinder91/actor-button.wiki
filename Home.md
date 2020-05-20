@@ -1,5 +1,5 @@
 # Actor Button
-This is a lightweight library developed using latest Angular 9 to show loader on button when we are doing some asynchronous task. 
+This is a lightweight library developed using latest Angular 9 to show or hide loader on button or disable it when we are doing some asynchronous task. 
 [StackBlitz Demo](https://stackblitz.com/edit/actor-btn)
 
 ## How to install
@@ -37,4 +37,4 @@ Note: you can also have promise operation. For reference, please visit [StackBli
 `
 
 
-Note: you can listen to **btnState** to show and hide loader or to do anything else, according to your use case.
+Note: you can listen to **btnState** event to show and hide loader or to do anything else, according to your use case.
